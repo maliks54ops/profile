@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burhandeen Abdul Malik — Graphic Designer, Colombo</title>
+<meta name="description" content="Burhandeen Abdul Malik is a freelance graphic designer in Colombo, Sri Lanka, making posters, campaigns, social content and brand marks.">
+<meta property="og:title" content="Burhandeen Abdul Malik — Graphic Designer">
+<meta property="og:description" content="Posters, campaigns and brand marks from Colombo.">
+<meta property="og:image" content="img/nike-air-max.webp">
+<meta name="theme-color" content="#E3E2DD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,200..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/nike-air-max.webp">
+<style>
+:root{
+  --bg:#E3E2DD; --ink:#15171B; --accent:#E4570F;
+  --soft:color-mix(in srgb,var(--ink) 64%,var(--bg));
+  --rule:color-mix(in srgb,var(--ink) 24%,var(--bg));
+  --g:clamp(1.1rem,3.6vw,3.25rem);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-size:1.0625rem;line-height:1.55;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased;transition:background-color .8s ease,color .8s ease;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.cond{font-variation-settings:"wdth" 62;font-weight:900;line-height:.84;text-transform:uppercase;letter-spacing:-.005em}
+.wide{font-variation-settings:"wdth" 125;font-weight:250}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:60;background:var(--ink);color:var(--bg);padding:.6rem 1rem;border-radius:999px}
+.skip:focus{top:1rem}
+
+/* ---------- header ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:1rem var(--g);mix-blend-mode:difference;color:#fff;pointer-events:none}
+.top a{text-decoration:none;pointer-events:auto}
+.top .mark{font-variation-settings:"wdth" 125;font-weight:700;letter-spacing:.02em}
+.top ul{display:flex;gap:clamp(1rem,3vw,2.25rem);list-style:none}
+.top ul a:hover{text-decoration:underline;text-underline-offset:.25em}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--accent);z-index:41;transition:background .8s}
+
+/* ---------- hero poster ---------- */
+.hero{min-height:100svh;position:relative;display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto;padding:5.5rem var(--g) 2.25rem;gap:0 clamp(1rem,3vw,2.5rem)}
+.crop{position:absolute;width:22px;height:22px;border:0 solid var(--ink);opacity:0;animation:in .6s 1.1s forwards}
+.crop.tl{top:4.5rem;left:calc(var(--g)*.45);border-top-width:1px;border-left-width:1px}
+.crop.tr{top:4.5rem;right:calc(var(--g)*.45);border-top-width:1px;border-right-width:1px}
+.crop.bl{bottom:1rem;left:calc(var(--g)*.45);border-bottom-width:1px;border-left-width:1px}
+.crop.br{bottom:1rem;right:calc(var(--g)*.45);border-bottom-width:1px;border-right-width:1px}
+.reg{position:absolute;top:4.1rem;left:50%;width:26px;height:26px;margin-left:-13px;border:1px solid var(--ink);border-radius:50%;opacity:0;animation:in .6s 1.2s forwards}
+.reg::before,.reg::after{content:"";position:absolute;background:var(--ink)}
+.reg::before{left:50%;top:-6px;bottom:-6px;width:1px}
+.reg::after{top:50%;left:-6px;right:-6px;height:1px}
+.vert{writing-mode:vertical-rl;transform:rotate(180deg);font-size:.95rem;letter-spacing:.04em;display:flex;justify-content:space-between;gap:2rem;color:var(--soft);grid-row:1/3;padding-block:.5rem;opacity:0;animation:in .8s .9s forwards}
+.vert b{color:var(--ink);font-weight:650}
+.name{align-self:end;position:relative;font-weight:inherit}
+.name .first{display:block;font-size:clamp(1.6rem,5.2vw,5.2rem);line-height:1;margin-bottom:.12em;opacity:0;animation:in .9s .55s forwards}
+.fillword{position:relative;display:block;font-size:clamp(5.2rem,min(24.5vw,33svh),25rem);margin-left:-.04em}
+.fillword .layer{display:block;color:transparent;-webkit-background-clip:text;background-clip:text;background-size:cover;background-position:center 40%;-webkit-text-stroke:1.5px var(--ink);transition:opacity 1.3s ease}
+.fillword .layer+.layer{position:absolute;inset:0}
+.fillword .row{display:block;overflow:hidden;padding-bottom:.02em}
+.fillword .row>span{display:block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.fillword .row:nth-child(2)>span{animation-delay:.12s}
+.now-showing{letter-spacing:normal;line-height:1.3;position:absolute;right:0;bottom:.4em;font-size:.85rem;color:var(--soft);text-align:right;font-variation-settings:"wdth" 100;font-weight:400;text-transform:none;opacity:0;animation:in .6s 1.4s forwards}
+.now-showing b{display:block;color:var(--ink);font-weight:650}
+@keyframes rise{to{transform:none}}
+@keyframes in{to{opacity:1}}
+.hero-foot{grid-column:2;display:grid;grid-template-columns:minmax(0,30rem) 1fr;gap:2rem;align-items:end;margin-top:1.75rem;opacity:0;animation:in .8s 1s forwards}
+.hero-foot p{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.45}
+.now{font-size:.95rem;color:var(--soft);text-align:right}
+.now span{color:var(--ink)}
+.now::before{content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:#2E9E57;margin-right:.5rem;box-shadow:0 0 0 3px #2e9e5733;animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #2e9e5700}}
+.btns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.25rem}
+.btn{display:inline-block;padding:.8rem 1.35rem;border-radius:999px;border:2px solid currentColor;font-weight:650;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* ---------- index ---------- */
+.index{padding:clamp(5rem,10vw,9rem) var(--g) clamp(3rem,6vw,5rem)}
+.index h2{font-size:1rem;font-weight:650;margin-bottom:1rem;color:var(--soft)}
+.index ol{list-style:none;border-top:2px solid var(--ink)}
+.index li a{display:grid;grid-template-columns:minmax(0,1fr) 12rem 13rem 4.5rem;align-items:baseline;gap:1rem;padding:.6rem 0 .5rem;border-bottom:1px solid var(--rule);text-decoration:none}
+.index .t{white-space:nowrap;overflow:hidden;font-size:clamp(2.2rem,6.4vw,5.6rem);transition:font-variation-settings .45s var(--ease),font-weight .45s var(--ease),color .2s}
+.index li a:hover .t,.index li a:focus-visible .t{font-variation-settings:"wdth" 112;font-weight:300;color:var(--hover)}
+.index .m{font-size:.95rem;color:var(--soft)}
+.index .y{text-align:right;font-variant-numeric:tabular-nums}
+.peek{position:fixed;z-index:30;width:min(22vw,300px);pointer-events:none;opacity:0;transform:translate(-50%,-50%) rotate(-3deg) scale(.85);transition:opacity .2s,transform .3s var(--ease);box-shadow:0 22px 44px -18px #0008;left:0;top:0}
+.peek.on{opacity:1;transform:translate(-50%,-55%) rotate(-3deg) scale(1)}
+
+/* ---------- chapters ---------- */
+.chapter{padding:clamp(4rem,9vw,8rem) var(--g);display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;gap:0 clamp(1rem,3vw,3rem);position:relative}
+.chapter>.side{writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(3.2rem,min(10.5vw,calc((100svh - 7rem) / 7.6)),10.5rem);align-self:start;position:sticky;top:4.5rem;white-space:nowrap}
+.spread{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1.5rem,3vw,2.5rem) clamp(.8rem,1.6vw,1.4rem);align-items:start}
+.brief{grid-column:span 4;position:sticky;top:5rem}
+.brief .kicker{font-size:.95rem;color:var(--soft);margin-bottom:.75rem}
+.brief h3{font-size:clamp(1.6rem,2.6vw,2.3rem);line-height:1.05;font-weight:800;font-variation-settings:"wdth" 88;margin-bottom:1rem;letter-spacing:-.01em}
+.brief p{max-width:34rem}
+.brief dl{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;margin-top:1.5rem;font-size:.92rem;padding-top:1rem;border-top:1px solid var(--rule)}
+.brief dt{color:var(--soft)}
+.swatches{display:flex;margin-top:1.5rem;outline:1px solid var(--rule)}
+.swatches li{list-style:none;flex:1;aspect-ratio:1/1.35;display:flex;align-items:flex-end;padding:.35rem;font-size:.68rem;font-variant-numeric:tabular-nums;letter-spacing:.02em;color:#15171B;transform-origin:bottom;transition:flex .4s var(--ease)}
+.swatches li.d{color:#fff}
+.swatches li:hover{flex:1.8}
+.swatch-label{font-size:.8rem;color:var(--soft);margin-top:.4rem}
+figure{position:relative}
+figure button{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden}
+figure button img{transition:transform .9s var(--ease)}
+figure button:hover img{transform:scale(1.025)}
+figcaption{display:flex;justify-content:space-between;gap:1rem;font-size:.88rem;margin-top:.55rem}
+figcaption span:last-child{color:var(--soft);text-align:right;font-variant-numeric:tabular-nums}
+.lead{grid-column:span 8}
+.lead::before,.lead::after{content:"";position:absolute;width:18px;height:18px;border:0 solid currentColor;opacity:.7}
+.lead::before{top:-12px;left:-12px;border-top-width:1px;border-left-width:1px}
+.lead::after{top:-12px;right:-12px;border-top-width:1px;border-right-width:1px}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+.tilt-l{rotate:-1.2deg}.tilt-r{rotate:1deg}
+.shadow img{box-shadow:0 18px 34px -18px #0009}
+.crop-wide img{aspect-ratio:21/9;object-fit:cover;width:100%}
+[data-par]{will-change:transform}
+
+/* ---------- horizontal format track ---------- */
+.track-wrap{position:relative;grid-column:1/-1;min-width:0;margin-top:clamp(3rem,6vw,5rem);z-index:2}
+.track-sticky{min-width:0;position:sticky;top:0;height:100svh;background:var(--bg);transition:background-color .8s;display:flex;flex-direction:column;justify-content:center;overflow:hidden;margin-inline:calc(var(--g)*-1)}
+.track-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:0 var(--g) 1.25rem}
+.track-head h3{font-size:clamp(2rem,5vw,4.2rem)}
+.track-head p{font-variant-numeric:tabular-nums;color:var(--soft)}
+.track{display:flex;gap:clamp(1rem,2vw,1.75rem);padding:0 var(--g);will-change:transform}
+.track figure{flex:none}
+.track figure img{height:min(58svh,560px);width:auto}
+.track figcaption{max-width:100%}
+.track-wrap.static .track-sticky{position:static;height:auto;overflow:visible}
+.track-wrap.static .track{overflow-x:auto;padding-bottom:1rem;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g)}
+.track-wrap.static .track-head{padding-top:4rem;flex-direction:column;gap:.4rem}
+.track-wrap.static .track figure{scroll-snap-align:start}
+.track-wrap.static .track figure img{height:min(52svh,440px)}
+
+/* ---------- about ---------- */
+.about{padding:clamp(5rem,10vw,9rem) var(--g);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem)}
+.about .quote{font-size:clamp(1.9rem,3.9vw,3.6rem);line-height:1.04;font-weight:700;font-variation-settings:"wdth" 80;letter-spacing:-.01em}
+.about .quote em{font-style:italic;font-weight:300;font-variation-settings:"wdth" 110}
+.about .more{margin-top:1.75rem;max-width:36rem;color:var(--soft)}
+.facts>div+div{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+.facts h3{font-size:1rem;font-weight:750;margin-bottom:.7rem}
+.tools{display:flex;flex-wrap:wrap;gap:.45rem}
+.tools li{list-style:none;border:1.5px solid var(--ink);padding:.3rem .8rem;border-radius:999px;font-size:.93rem}
+.timeline{list-style:none}
+.timeline li{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:.4rem 0}
+.timeline time{color:var(--soft);font-variant-numeric:tabular-nums}
+.timeline strong{display:block;font-weight:650}
+
+/* ---------- contact ---------- */
+.contact{padding:clamp(5rem,10vw,9rem) var(--g) 3rem}
+.contact .ask{font-size:1.15rem;font-weight:400;margin-bottom:1rem}
+.contact .mail{display:block;font-size:clamp(2.1rem,8.4vw,8.6rem);line-height:.95;text-decoration:none;overflow-wrap:anywhere;transition:font-variation-settings .6s var(--ease),font-weight .6s var(--ease),color .2s}
+.contact .mail:hover,.contact .mail:focus-visible{font-variation-settings:"wdth" 112;font-weight:250;color:var(--accent)}
+.contact .row{display:flex;gap:clamp(1.5rem,5vw,4rem);flex-wrap:wrap;margin-top:2.5rem;align-items:end}
+.contact .row p span{display:block;color:var(--soft);font-size:.92rem}
+footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.25rem 0 2rem;margin-inline:var(--g);font-size:.85rem;color:var(--soft);border-top:1px solid var(--rule)}
+
+/* ---------- cursor + lightbox ---------- */
+.cursor{position:fixed;left:0;top:0;z-index:50;pointer-events:none;width:80px;height:80px;border-radius:50%;background:var(--accent);color:var(--bg);display:grid;place-items:center;font-size:.85rem;font-weight:700;transform:translate(-50%,-50%) scale(0);transition:transform .25s var(--ease),background .8s,color .8s}
+.cursor.on{transform:translate(-50%,-50%) scale(1)}
+@media (pointer:fine){figure button{cursor:none}}
+dialog{margin:auto;border:0;padding:0;background:transparent;max-width:min(94vw,1300px);max-height:94vh;color:#F6F5F1;overflow:visible}
+dialog::backdrop{background:#101114f2}
+dialog[open] figure{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+dialog figure{display:flex;flex-direction:column;align-items:center;gap:.9rem}
+dialog img{max-height:82vh;width:auto}
+dialog figcaption{display:block;text-align:center}
+dialog figcaption strong{display:block}
+dialog figcaption span{color:#A9A8A2}
+.close{position:fixed;top:1rem;right:1rem;background:#F6F5F1;color:#15171B;border:0;border-radius:999px;padding:.55rem 1.1rem;font-weight:650;cursor:pointer}
+.nav-lb{position:fixed;top:50%;transform:translateY(-50%);background:#F6F5F1;color:#15171B;border:0;border-radius:999px;width:3rem;height:3rem;font-weight:700;cursor:pointer;font-size:1.2rem}
+.nav-lb.prev{left:1rem}.nav-lb.next{right:1rem}
+
+@media (max-width:900px){
+  .index li a{grid-template-columns:minmax(0,1fr) auto}
+  .index .m:not(.y){display:none}
+  .brief,.lead,.c4,.c5,.c6,.c7,.c8{grid-column:span 12}
+  .brief{position:static}
+  .c4.half,.c6.half{grid-column:span 6}
+  .chapter>.side{font-size:clamp(3rem,13vw,5rem)}
+  .about{grid-template-columns:1fr}
+  .hero-foot{grid-template-columns:1fr}
+  .now{text-align:left}
+  .now-showing{display:none}
+}
+@media (max-width:560px){
+  .hero{grid-template-columns:1fr}
+  .vert,.reg{display:none}
+  .hero-foot{grid-column:1}
+  .chapter{grid-template-columns:1fr}
+  .chapter>.side{writing-mode:horizontal-tb;transform:none;position:static;font-size:3.4rem;margin-bottom:1.5rem;white-space:normal;max-height:none}
+  .timeline li{grid-template-columns:1fr;gap:0}
+  .tilt-l,.tilt-r{rotate:0deg}
+  .nav-lb{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .fillword .row>span{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#index">Skip to work</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Abdul Malik, back to top">AM</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#index">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+
+<main id="top">
+  <!-- HERO: composed as a poster -->
+  <section class="hero" data-bg="#E3E2DD" data-ink="#15171B" data-accent="#E4570F" aria-label="Introduction">
+    <i class="crop tl"></i><i class="crop tr"></i><i class="crop bl"></i><i class="crop br"></i><i class="reg"></i>
+    <p class="vert"><b>Graphic designer</b><span>Colombo, Sri Lanka</span><span>Freelance since 2024</span></p>
+    <h1 class="name">
+      <span class="first wide">Burhandeen</span>
+      <span class="fillword cond" aria-hidden="true">
+        <span class="layer" id="fillA"><span class="row"><span>Abdul</span></span><span class="row"><span>Malik</span></span></span>
+        <span class="layer" id="fillB" style="opacity:0"><span class="row"><span>Abdul</span></span><span class="row"><span>Malik</span></span></span>
+        <span class="now-showing" aria-hidden="true">Filled with<b id="nowName">Nike Air Max</b></span>
+      </span>
+      <span class="sr">Abdul Malik</span>
+    </h1>
+    <div class="hero-foot">
+      <div>
+        <p>I design posters, social campaigns and brand marks that read in a second on a phone and still hold up on a billboard.</p>
+        <div class="btns">
+          <a class="btn solid" href="#index">See the work</a>
+          <a class="btn" href="Burhandeen_Abdul_Malik_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <p class="now">Available for freelance work · <span>HND student at AMDT</span></p>
+    </div>
+  </section>
+
+  <!-- INDEX -->
+  <section class="index" id="index" data-bg="#E3E2DD" data-ink="#15171B" data-accent="#E4570F" aria-labelledby="index-h">
+    <h2 id="index-h">Selected work, 2024–2026</h2>
+    <ol>
+      <li><a href="#rftp" data-peek="img/rftp-poster.webp" style="--hover:#1E4262"><span class="t cond">Run for the Planet</span><span class="m">Sustainability campaign</span><span class="m">11 formats, print to reel</span><span class="m y">2025</span></a></li>
+      <li><a href="#sneakers" data-peek="img/nike-pro.webp" style="--hover:#C94A05"><span class="t cond">Sneaker ads</span><span class="m">Product advertising</span><span class="m">Posters, social square</span><span class="m y">2025</span></a></li>
+      <li><a href="#product" data-peek="img/boat-earbuds.webp" style="--hover:#1F5A59"><span class="t cond">Product stories</span><span class="m">Tech and fragrance</span><span class="m">A3 posters</span><span class="m y">2025</span></a></li>
+      <li><a href="#posters" data-peek="img/pongal-offer.webp" style="--hover:#8A2E29"><span class="t cond">Posters for people</span><span class="m">Retail, events, awareness</span><span class="m">Story, A3 posters</span><span class="m y">2024–25</span></a></li>
+      <li><a href="#marks" data-peek="img/md-jam-logos.webp" style="--hover:#8B1B3D"><span class="t cond">Marks &amp; merch</span><span class="m">Identity and apparel</span><span class="m">Logos, mockups, deck</span><span class="m y">2025</span></a></li>
+    </ol>
+  </section>
+
+  <!-- CHAPTER: Run for the Planet -->
+  <section class="chapter" id="rftp" data-bg="#0D243E" data-ink="#F2F4F1" data-accent="#7CEB4D" aria-labelledby="rftp-h">
+    <h2 class="side cond" id="rftp-h">Run for the Planet</h2>
+    <div class="spread">
+      <div class="brief">
+        <p class="kicker">Self-initiated campaign for an adidas × Parley Earth Day run</p>
+        <h3>Every kilometre run removes plastic from the ocean. The design had to say that in five words.</h3>
+        <p>One system across eleven formats. Navy and mint carry over from the Parley shoe, a heavy condensed headline does the talking, and one green button is the only call to action, whether it's on a billboard or a phone.</p>
+        <dl><dt>Role</dt><dd>Concept, layout, retouching, reel covers</dd><dt>Tools</dt><dd>Photoshop, Illustrator, CapCut</dd><dt>Event</dt><dd>22 April 2025, Havelock Mall, Colombo</dd></dl>
+        <ul class="swatches"><li class="d" style="background:#091A2F">#091A2F</li><li class="d" style="background:#1E4262">#1E4262</li><li style="background:#6FB5A0">#6FB5A0</li><li style="background:#7CEB4D">#7CEB4D</li><li style="background:#F4F4F4">#F4F4F4</li></ul>
+        <p class="swatch-label">Palette sampled from the artwork</p>
+      </div>
+      <figure class="lead"><button type="button" data-t="Run for the Planet, event poster" data-d="A3 · 297 × 420 mm"><img src="img/rftp-poster.webp" alt="Event poster: Run for the Planet 2025, a mint running shoe floating on navy diagonal stripes" loading="lazy" width="990" height="1400"></button><figcaption><span>Event poster</span><span>A3 · 297 × 420 mm</span></figcaption></figure>
+
+    </div>
+      <div class="track-wrap" id="trackWrap">
+      <div class="track-sticky">
+        <div class="track-head"><h3 class="cond">One idea, every format</h3><p id="trackCount" aria-live="off">Scroll to move through 10 pieces</p></div>
+        <div class="track" id="track">
+          <figure><button type="button" data-t="Digital invite" data-d="1414 × 2000 px"><img src="img/rftp-invite.webp" alt="Black digital invite: Run for the Planet, Earth Day, April 22 2025 at Havelock Mall" loading="lazy" width="990" height="1400"></button><figcaption><span>Digital invite</span><span>1414 × 2000</span></figcaption></figure>
+          <figure><button type="button" data-t="Billboard" data-d="Square · 1:1"><img src="img/rftp-billboard.webp" alt="Billboard: fractured low-poly runner, Sustainability fitness campaign, April 22 2025" loading="lazy" width="1400" height="1400"></button><figcaption><span>Billboard</span><span>1 : 1</span></figcaption></figure>
+          <figure><button type="button" data-t="Facebook reel cover" data-d="1080 × 1920 px"><img src="img/fb-reel.webp" alt="Facebook reel cover: Every km removes plastic waste" loading="lazy" width="787" height="1400"></button><figcaption><span>Facebook reel</span><span>1080 × 1920</span></figcaption></figure>
+          <figure><button type="button" data-t="Instagram reel cover" data-d="1080 × 1920 px"><img src="img/insta-reel.webp" alt="Instagram reel cover: runner against a pale wall, Join the global run" loading="lazy" width="787" height="1400"></button><figcaption><span>Instagram reel</span><span>1080 × 1920</span></figcaption></figure>
+          <figure><button type="button" data-t="TikTok reel cover" data-d="1080 × 1920 px"><img src="img/reel-every-km.webp" alt="TikTok reel cover: Every km removes plastic waste" loading="lazy" width="787" height="1400"></button><figcaption><span>TikTok reel</span><span>1080 × 1920</span></figcaption></figure>
+          <figure><button type="button" data-t="Web pop-up banner" data-d="1920 × 1080 px"><img src="img/parley-banner.webp" alt="Web pop-up banner: Move for a greener future" loading="lazy" width="1400" height="788"></button><figcaption><span>Web pop-up banner</span><span>1920 × 1080</span></figcaption></figure>
+          <figure><button type="button" data-t="Timeless Classics" data-d="A3 poster"><img src="img/timeless-classics.webp" alt="A3 poster: Timeless Classics, 35mm crowd photo over three stripes and a mint shoe" loading="lazy" width="990" height="1400"></button><figcaption><span>Timeless Classics</span><span>A3</span></figcaption></figure>
+          <figure><button type="button" data-t="Landing page concept" data-d="Desktop web"><img src="img/adidas-landing.webp" alt="Landing page concept with product cards and campaign sign-up" loading="lazy" width="896" height="1400"></button><figcaption><span>Landing page</span><span>Web</span></figcaption></figure>
+          <figure><button type="button" data-t="Event wristbands" data-d="Silicone, three colourways"><img src="img/wristbands.webp" alt="Three silicone wristbands printed Run for the Planet" loading="lazy" width="1400" height="1120"></button><figcaption><span>Event wristbands</span><span>Navy, white, black</span></figcaption></figure>
+          <figure><button type="button" data-t="Training tee" data-d="Front and back"><img src="img/tshirt.webp" alt="Black t-shirt mockup with stripes on the front and a chevron stack on the back" loading="lazy" width="626" height="417"></button><figcaption><span>Training tee</span><span>Front / back</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER: Sneakers -->
+  <section class="chapter" id="sneakers" data-bg="#EA5908" data-ink="#0C0C0C" data-accent="#FCFBFC" aria-labelledby="sn-h">
+    <h2 class="side cond" id="sn-h">Sneaker ads</h2>
+    <div class="spread">
+      <div class="brief">
+        <p class="kicker">Product advertising studies</p>
+        <h3>Make the shoe the loudest thing on the page, then let the type fight it.</h3>
+        <p>Glow and reflection for the Air Max, a hard diagonal split for Nike Pro, and two illustrated collages that lean into sneaker culture rather than product shots.</p>
+        <dl><dt>Tools</dt><dd>Photoshop, Illustrator</dd><dt>Skills</dt><dd>Masking, lighting, expressive type</dd></dl>
+        <ul class="swatches"><li style="background:#EA5908">#EA5908</li><li class="d" style="background:#822E0C">#822E0C</li><li style="background:#9D972C">#9D972C</li><li class="d" style="background:#0C0C0C">#0C0C0C</li><li style="background:#FCFBFC">#FCFBFC</li></ul>
+        <p class="swatch-label">Palette sampled from the artwork</p>
+      </div>
+      <figure class="lead"><button type="button" data-t="Nike Air Max, yellow edition" data-d="Social square · 1:1"><img src="img/nike-air-max.webp" alt="Nike Air Max ad: shoe floating over glowing yellow NIKE letters with Just Do It reflected below" loading="lazy" width="1400" height="1400"></button><figcaption><span>Air Max, yellow edition</span><span>1 : 1</span></figcaption></figure>
+      <figure class="c5 shadow tilt-l" data-par="-0.06"><button type="button" data-t="Nike Pro, Athlete" data-d="A3 poster"><img src="img/nike-pro.webp" alt="Nike Pro poster: orange and white diagonal split with distressed type" loading="lazy" width="990" height="1400"></button><figcaption><span>Nike Pro</span><span>A3</span></figcaption></figure>
+      <div class="c7" style="display:grid;gap:clamp(1.5rem,3vw,2.5rem)">
+        <figure data-par="0.05"><button type="button" data-t="More Than Fly" data-d="Landscape illustration"><img src="img/nike-more-than-fly.webp" alt="Illustrated collage: cartoon basketball character, shattered Just Do It lettering and stacked sneakers" loading="lazy" width="842" height="595"></button><figcaption><span>More Than Fly</span><span>Illustration</span></figcaption></figure>
+        <figure data-par="0.03"><button type="button" data-t="Forever Sport" data-d="Landscape illustration"><img src="img/adidas-illustration.webp" alt="Three-panel illustration: adidas lettering, a white sneaker and a colourful runner" loading="lazy" width="842" height="595"></button><figcaption><span>Forever Sport</span><span>Illustration</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER: Product -->
+  <section class="chapter" id="product" data-bg="#1F5A59" data-ink="#F2EFEA" data-accent="#E3C36A" aria-labelledby="pr-h">
+    <h2 class="side cond" id="pr-h">Product stories</h2>
+    <div class="spread">
+      <div class="brief">
+        <p class="kicker">Promotional posters for tech and fragrance</p>
+        <h3>Two products, two temperatures: a cool teal podium and a silver, still-life calm.</h3>
+        <p>The boAt earbuds float above a stepped podium with callouts for the two features buyers ask about. Veloura is a fictional perfume, set in widely spaced serif capitals to feel quiet and expensive.</p>
+        <dl><dt>Tools</dt><dd>Photoshop</dd><dt>Skills</dt><dd>Product compositing, lighting, layout</dd></dl>
+        <ul class="swatches"><li class="d" style="background:#195755">#195755</li><li style="background:#548688">#548688</li><li style="background:#C0B9B9">#C0B9B9</li><li class="d" style="background:#7E787C">#7E787C</li><li style="background:#F4F3F4">#F4F3F4</li></ul>
+        <p class="swatch-label">Palette sampled from the artwork</p>
+      </div>
+      <figure class="c4 half lead"><button type="button" data-t="boAt 141 earbuds" data-d="A3 poster"><img src="img/boat-earbuds.webp" alt="boAt earbuds poster: teal earbuds floating over a stepped podium with feature callouts" loading="lazy" width="990" height="1400"></button><figcaption><span>boAt 141 earbuds</span><span>A3</span></figcaption></figure>
+      <figure class="c4 half shadow tilt-r" style="margin-top:clamp(0rem,8vw,7rem)" data-par="-0.07"><button type="button" data-t="Veloura fragrance" data-d="A3 poster"><img src="img/veloura.webp" alt="Veloura perfume poster: violet bottle on a silver ledge under a bare branch, 15% off" loading="lazy" width="990" height="1400"></button><figcaption><span>Veloura</span><span>A3</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- CHAPTER: Posters -->
+  <section class="chapter" id="posters" data-bg="#8A2E29" data-ink="#F4EBCC" data-accent="#DABE8E" aria-labelledby="po-h">
+    <h2 class="side cond" id="po-h">Posters for people</h2>
+    <div class="spread">
+      <div class="brief">
+        <p class="kicker">Retail, exhibition and awareness posters</p>
+        <h3>Different audiences, different rules: a festival sale, a flower show and a caffeine warning.</h3>
+        <p>The Pongal story uses temple arches, gold and a peacock for a clothing shop's seasonal offer. The exhibition poster masks floral photography into a giant Z. Tame the Beast turns caffeine into a battery: one can is four bars out of five.</p>
+        <dl><dt>Tools</dt><dd>Photoshop, Illustrator</dd><dt>Formats</dt><dd>Story 1080 × 1920, A3</dd></dl>
+        <ul class="swatches"><li class="d" style="background:#8A2E29">#8A2E29</li><li style="background:#DABE8E">#DABE8E</li><li style="background:#F4EBCC">#F4EBCC</li><li class="d" style="background:#D2531E">#D2531E</li><li style="background:#9BDF02">#9BDF02</li></ul>
+        <p class="swatch-label">Palette sampled from the artwork</p>
+      </div>
+      <figure class="c4 half lead"><button type="button" data-t="Pongal offer" data-d="Story · 1080 × 1920 px"><img src="img/pongal-offer.webp" alt="Pongal offer story: pot of pongal under a gold temple arch, up to 20% off" loading="lazy" width="787" height="1400"></button><figcaption><span>Pongal offer</span><span>1080 × 1920</span></figcaption></figure>
+      <figure class="c4 half shadow tilt-l" style="margin-top:clamp(0rem,6vw,5rem)" data-par="-0.06"><button type="button" data-t="Flowers exhibition" data-d="A3 poster"><img src="img/flowers-exhibition.webp" alt="Flowers exhibition poster: vertical orange FLOWERS and a giant Z filled with floral photography" loading="lazy" width="990" height="1400"></button><figcaption><span>Flowers exhibition</span><span>A3</span></figcaption></figure>
+      <figure class="c4 shadow tilt-r" style="grid-column:5 / span 4" data-par="0.04"><button type="button" data-t="Tame the Beast" data-d="A3 poster"><img src="img/tame-the-beast.webp" alt="Tame the Beast poster: one can, four bars, 160 mg, with a lime battery graphic" loading="lazy" width="990" height="1400"></button><figcaption><span>Tame the Beast</span><span>A3</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- CHAPTER: Marks & merch -->
+  <section class="chapter" id="marks" data-bg="#F3EEEA" data-ink="#4A1530" data-accent="#1E9A4A" aria-labelledby="mk-h">
+    <h2 class="side cond" id="mk-h">Marks &amp; merch</h2>
+    <div class="spread">
+      <div class="brief">
+        <p class="kicker">Logo exploration, apparel and presentation</p>
+        <h3>Four directions for one jam brand, and graphics that have to work on fabric.</h3>
+        <p>The MD Jam redesign tests a fruit silhouette, a hand-drawn wreath, a melting wordmark and a jar outline. The falcon hoodie pairs a small helmet mark on the chest with a full-back illustration.</p>
+        <dl><dt>Tools</dt><dd>Illustrator, Photoshop</dd><dt>Skills</dt><dd>Vector illustration, logo design, mockups</dd></dl>
+        <ul class="swatches"><li class="d" style="background:#8B1B3D">#8B1B3D</li><li style="background:#E88A1F">#E88A1F</li><li class="d" style="background:#1E9A4A">#1E9A4A</li><li class="d" style="background:#4A1530">#4A1530</li><li style="background:#FFFFFF">#FFFFFF</li></ul>
+        <p class="swatch-label">Palette sampled from the artwork</p>
+      </div>
+      <figure class="lead"><button type="button" data-t="MD Jam logo redesign" data-d="Four directions"><img src="img/md-jam-logos.webp" alt="Four MD Jam logo concepts: fruit silhouette, wreath with strawberries, melting letters, jar outline" loading="lazy" width="1080" height="1080"></button><figcaption><span>MD Jam, four directions</span><span>Vector</span></figcaption></figure>
+      <figure class="c12"><button type="button" data-t="Falcon hoodie" data-d="Front and back"><img src="img/falcon-hoodie.webp" alt="White hoodie mockup: small helmet mark on the chest, large black falcon on the back" loading="lazy" width="1400" height="689"></button><figcaption><span>Falcon hoodie</span><span>Front / back</span></figcaption></figure>
+      <figure class="c4"><button type="button" data-t="Canvas tote" data-d="Mockup"><img src="img/tote.webp" alt="Black canvas tote bag mockup" loading="lazy" width="736" height="736"></button><figcaption><span>Canvas tote</span><span>Mockup</span></figcaption></figure>
+      <figure class="c8"><button type="button" data-t="Presentation template, cover" data-d="16:9"><img src="img/deck-cover.webp" alt="Presentation cover slide: PRESENTATION over a blurred monochrome swirl" loading="lazy" width="1400" height="788"></button><figcaption><span>Deck cover</span><span>16 : 9</span></figcaption></figure>
+      <figure class="c8" style="grid-column:5 / span 8"><button type="button" data-t="Presentation template, contents" data-d="16:9"><img src="img/deck-contents.webp" alt="Presentation contents slide with a 35mm photo of sneakers" loading="lazy" width="1400" height="788"></button><figcaption><span>Deck contents</span><span>16 : 9</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" data-bg="#E3E2DD" data-ink="#15171B" data-accent="#E4570F" aria-labelledby="about-h">
+    <div>
+      <h2 class="sr" id="about-h">About</h2>
+      <p class="quote">I'm a multidisciplinary designer in Colombo, and I care about one thing above the rest: <em>that the message lands before the thumb scrolls on.</em></p>
+      <p class="more">I've freelanced since 2024 on social posts, ad banners and promotional layouts, working with each client so the final artwork sits inside their brand. I draw vectors in Illustrator, cut out and composite in Photoshop, and edit reels in CapCut. My AMDT diploma also covered animation and VFX, interior design and fashion, which is why apparel and motion keep turning up in my work.</p>
+    </div>
+    <div class="facts">
+      <div><h3>Tools</h3><ul class="tools"><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>CapCut</li></ul></div>
+      <div><h3>What I design</h3><ul class="tools"><li>Social media assets</li><li>Promotional banners</li><li>Brand identity</li><li>Layout</li><li>Typography</li><li>Vector illustration</li></ul></div>
+      <div><h3>Experience and study</h3>
+        <ol class="timeline">
+          <li><time>2025 – now</time><div><strong>HND in Graphic Design</strong>AMDT School of Creativity</div></li>
+          <li><time>2024 – now</time><div><strong>Freelance graphic designer</strong>Colombo</div></li>
+          <li><time>2025</time><div><strong>Diploma in Graphic Design</strong>AMDT School of Creativity</div></li>
+          <li><time>2024</time><div><strong>G.C.E. O/L</strong>Amal International School</div></li>
+        </ol></div>
+      <div><h3>Languages</h3><p>English (professional), Tamil (native), Sinhala (conversational)</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" data-bg="#15171B" data-ink="#F2F1EC" data-accent="#E4570F" aria-labelledby="contact-h">
+    <h2 class="ask" id="contact-h">Got a brief, a launch or a sale to promote? Email me.</h2>
+    <a class="mail cond" href="mailto:malikspike15@gmail.com">malikspike15@gmail.com</a>
+    <div class="row">
+      <p><span>Phone and WhatsApp</span><a href="https://wa.me/94743416142">+94 74 341 6142</a></p>
+      <p><span>Based in</span>Colombo, Sri Lanka</p>
+      <p><a class="btn" href="Burhandeen_Abdul_Malik_CV.pdf" download>Download CV</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Burhandeen Abdul Malik. Set in Archivo.</p>
+  <p>Brand work shown is self-initiated or student work. No affiliation with the brands is implied.</p>
+</footer>
+
+<div class="cursor" aria-hidden="true">View</div>
+<img class="peek" alt="" aria-hidden="true">
+<dialog id="lb" aria-label="Enlarged artwork">
+  <button class="close" type="button">Close</button>
+  <button class="nav-lb prev" type="button" aria-label="Previous piece">‹</button>
+  <button class="nav-lb next" type="button" aria-label="Next piece">›</button>
+  <figure><img id="lb-img" alt=""><figcaption><strong id="lb-t"></strong><span id="lb-d"></span></figcaption></figure>
+</dialog>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(pointer: fine)').matches;
+const root = document.documentElement.style;
+
+/* Hero: his name filled with his own posters */
+const fills = [['nike-air-max','Nike Air Max'],['rftp-poster','Run for the Planet'],['pongal-offer','Pongal offer'],['nike-pro','Nike Pro'],['flowers-exhibition','Flowers exhibition'],['tame-the-beast','Tame the Beast'],['boat-earbuds','boAt earbuds']];
+const A = document.getElementById('fillA'), B = document.getElementById('fillB'), nowName = document.getElementById('nowName');
+let n = 0, showA = true;
+A.style.backgroundImage = `url(img/${fills[0][0]}.webp)`;
+addEventListener('load', () => fills.forEach(([f]) => { const i = new Image(); i.src = `img/${f}.webp`; }));
+if (!reduce) setInterval(() => {
+  if (document.hidden) return;
+  n = (n + 1) % fills.length;
+  const next = showA ? B : A, cur = showA ? A : B;
+  next.style.backgroundImage = `url(img/${fills[n][0]}.webp)`;
+  next.style.opacity = 1; cur.style.opacity = 0; showA = !showA;
+  nowName.textContent = fills[n][1];
+}, 2800);
+
+/* Page colour follows the chapter in view */
+const setTheme = el => {
+  root.setProperty('--bg', el.dataset.bg);
+  root.setProperty('--ink', el.dataset.ink);
+  root.setProperty('--accent', el.dataset.accent);
+  document.querySelector('meta[name=theme-color]').content = el.dataset.bg;
+};
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && setTheme(e.target)), { rootMargin: '-50% 0px -50% 0px' });
+document.querySelectorAll('[data-bg]').forEach(z => io.observe(z));
+
+/* Index hover preview */
+const peek = document.querySelector('.peek');
+if (fine) document.querySelectorAll('[data-peek]').forEach(a => {
+  a.addEventListener('mouseenter', () => { peek.src = a.dataset.peek; peek.classList.add('on'); });
+  a.addEventListener('mouseleave', () => peek.classList.remove('on'));
+  a.addEventListener('mousemove', e => { peek.style.left = e.clientX + 'px'; peek.style.top = e.clientY + 'px'; });
+});
+
+/* "View" cursor over artwork */
+const cursor = document.querySelector('.cursor');
+if (fine) {
+  addEventListener('mousemove', e => { cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; }, { passive: true });
+  document.querySelectorAll('figure button').forEach(b => {
+    b.addEventListener('mouseenter', () => cursor.classList.add('on'));
+    b.addEventListener('mouseleave', () => cursor.classList.remove('on'));
+  });
+}
+
+/* Horizontal format track: vertical scroll drives it sideways */
+const wrap = document.getElementById('trackWrap'), track = document.getElementById('track'), count = document.getElementById('trackCount');
+const pieces = track.children.length;
+let pinned = false;
+function sizeTrack() {
+  pinned = !reduce && innerWidth > 900;
+  wrap.classList.toggle('static', !pinned);
+  wrap.style.height = pinned ? (track.scrollWidth - innerWidth + innerHeight) + 'px' : '';
+  if (!pinned) { track.style.transform = ''; count.textContent = 'Swipe sideways through ' + pieces + ' pieces'; }
+}
+
+/* Scroll-linked: progress bar, track, gentle parallax */
+const bar = document.querySelector('.progress');
+const par = [...document.querySelectorAll('[data-par]')];
+let ticking = false;
+function onScroll() {
+  ticking = false;
+  const max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${scrollY / max})`;
+  if (pinned) {
+    const r = wrap.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / (wrap.offsetHeight - innerHeight)));
+    track.style.transform = `translate3d(${-p * (track.scrollWidth - innerWidth)}px,0,0)`;
+    count.textContent = `${Math.min(pieces, Math.floor(p * pieces) + 1)} / ${pieces}`;
+  }
+  if (!reduce && innerWidth > 560) par.forEach(el => {
+    const r = el.getBoundingClientRect();
+    const d = (r.top + r.height / 2 - innerHeight / 2);
+    el.style.translate = `0 ${d * parseFloat(el.dataset.par)}px`;
+  });
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+addEventListener('resize', () => { sizeTrack(); onScroll(); });
+addEventListener('load', () => { sizeTrack(); onScroll(); });
+sizeTrack(); onScroll();
+
+/* Lightbox with previous / next */
+const lb = document.getElementById('lb'), li = document.getElementById('lb-img');
+const all = [...document.querySelectorAll('figure button')];
+let at = 0;
+function show(i) {
+  at = (i + all.length) % all.length;
+  const b = all[at], img = b.querySelector('img');
+  li.src = img.src; li.alt = img.alt;
+  document.getElementById('lb-t').textContent = b.dataset.t;
+  document.getElementById('lb-d').textContent = b.dataset.d;
+}
+all.forEach((b, i) => b.addEventListener('click', () => { show(i); cursor.classList.remove('on'); lb.showModal(); }));
+lb.querySelector('.close').onclick = () => lb.close();
+lb.querySelector('.prev').onclick = () => show(at - 1);
+lb.querySelector('.next').onclick = () => show(at + 1);
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+lb.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(at + 1); if (e.key === 'ArrowLeft') show(at - 1); });
+</script>
+</body>
+</html>
